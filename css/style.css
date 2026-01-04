@@ -1,0 +1,72 @@
+/* Reseteo básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f9f9f9; /* Color de fondo suave */
+    font-family: 'Arial', sans-serif;
+    overflow: hidden; /* Evita scroll si el botón crece mucho */
+}
+
+.contenedor {
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+}
+
+/* Estilo de la imagen */
+#imagen-gato {
+    width: 100%;
+    max-width: 300px;
+    height: 300px; /* Altura fija para que no salte todo */
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Permite que los botones se acomoden */
+}
+
+button {
+    padding: 10px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#btn-si {
+    background-color: #2ecc71; /* Verde */
+    color: white;
+    font-weight: bold;
+}
+
+#btn-no {
+    background-color: #e74c3c; /* Rojo */
+    color: white;
+    font-weight: bold;
+}
+
+/* Efecto cuando pasas el mouse (opcional) */
+button:hover {
+    transform: scale(1.05);
+}
